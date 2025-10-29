@@ -1,0 +1,75 @@
+.date-range-card {
+  margin: 6px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #f9fcff, #ffffff);
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  padding: 10px 20px;
+  max-width: 400px;
+  box-sizing: border-box;
+  backdrop-filter: blur(8px);
+  font-family: "Inter", sans-serif;
+}
+
+.card-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0078d7;
+}
+
+.date-inputs {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.date-input-group {
+  flex: 1 1 120px;
+  min-width: 120px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.date-input-group label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #475569;
+  padding-left: 2px;
+}
+
+.date-inputs input[type="date"] {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.date-inputs input[type="date"]:focus {
+  outline: none;
+  border-color: #0078d7;
+  box-shadow: 0 2px 6px rgba(0, 120, 215, 0.2);
+}
+
+.date-helper-text {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #005a9e;
+  padding: 8px 12px;
+  background-color: #f0f7ff;
+  border: 1px solid #b3d4ff;
+  border-radius: 6px;
+  margin-top: 8px;
+  text-align: center;
+}
+
+@media (max-width: 480px) {
+  .date-inputs {
+    flex-direction: column;
+    gap: 12px;
+  }
+}

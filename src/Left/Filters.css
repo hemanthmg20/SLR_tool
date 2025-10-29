@@ -1,0 +1,83 @@
+.filters-card {
+  margin: 6px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #f9fcff, #ffffff);
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  padding: 10px 20px;
+  max-width: 400px;
+  font-family: "Inter", sans-serif;
+}
+
+.card-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0078d7;
+  margin-bottom: 12px;
+}
+
+.filter-options-group {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  padding: 6px;
+  overflow: hidden;
+}
+
+.filter-checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #334155;
+  cursor: pointer;
+  padding: 8px 10px;
+  border-radius: 8px;
+  transition: background-color 0.2s ease;
+}
+
+.filter-checkbox-row:hover {
+  background-color: #f8f9fa;
+}
+
+.filter-checkbox-row input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+  accent-color: #0078d7;
+}
+
+.filter-checkbox-row.disabled-filter {
+  color: #999;
+  cursor: not-allowed;
+}
+
+.filter-warning {
+  color: #dc2626;
+  background-color: #fff1f2;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  text-align: center;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .filters-card {
+    padding: 16px 20px;
+  }
+
+  .card-heading {
+    font-size: 1.1rem;
+  }
+
+  .filter-checkbox-row {
+    font-size: 0.9rem;
+  }
+}

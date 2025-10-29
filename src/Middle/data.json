@@ -1,0 +1,182 @@
+[
+  [
+    {
+      "name": "Hypertension"
+    },
+    {
+      "summary": [
+        "JNC 8 guidelines recommend a target BP of <140/90 mmHg for most adults.",
+        "Lifestyle modifications (DASH diet, exercise) are foundational for management.",
+        "Thiazide diuretics are a preferred initial monotherapy for uncomplicated cases."
+      ]
+    },
+    {
+      "limitations": [
+        "Patient adherence to lifelong medication and lifestyle changes is challenging.",
+        "Secondary causes of hypertension may be missed in initial workup."
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Type 2 Diabetes Mellitus"
+    },
+    {
+      "summary": [
+        "Metformin remains the first-line pharmacologic agent for T2DM.",
+        "Newer agents (GLP-1 RAs, SGLT2 inhibitors) offer cardiovascular and renal protection.",
+        "Annual foot exams and retinopathy screenings are essential to prevent complications."
+      ]
+    },
+    {
+      "limitations": [
+        "Risk of hypoglycemia with insulin or sulfonylureas requires careful titration.",
+        "Management complexity increases with multiple comorbidities."
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Asthma"
+    },
+    {
+      "summary": [
+        "Diagnosis requires documentation of variable airflow limitation (spirometry).",
+        "Inhaled corticosteroids (ICS) are the primary long-term control medications.",
+        "All patients should have a written Asthma Action Plan."
+      ]
+    },
+    {
+      "limitations": [
+        "Difficulty in differentiating asthma from COPD in older smokers.",
+        "Poor inhaler technique is a major cause of treatment failure."
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Depression (Major Depressive Disorder)"
+    },
+    {
+      "summary": [
+        "Combination of psychotherapy (CBT) and pharmacotherapy (SSRIs) is often most effective.",
+        "Initial treatment response can take 4–6 weeks to fully manifest.",
+        "Electroconvulsive therapy (ECT) is highly effective for severe, refractory depression."
+      ]
+    },
+    {
+      "limitations": [
+        "Stigma often prevents timely seeking of treatment.",
+        "Finding the correct antidepressant and dose can be a lengthy trial-and-error process."
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Chronic Kidney Disease (CKD)"
+    },
+    {
+      "summary": [
+        "ACE inhibitors or ARBs are essential to slow progression, especially in proteinuria.",
+        "Goals include managing blood pressure and controlling hyperglycemia.",
+        "Dietary protein restriction may be beneficial in later stages."
+      ]
+    },
+    {
+      "limitations": [
+        "GFR measurement relies on serum creatinine, which can be inaccurate in some populations.",
+        "High cost and limited access to dialysis or transplantation."
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Osteoarthritis"
+    },
+    {
+      "summary": [
+        "Weight management and exercise are the most important non-pharmacologic interventions.",
+        "Acetaminophen and topical NSAIDs are preferred first-line analgesics.",
+        "Intra-articular corticosteroid injections offer temporary relief for flares."
+      ]
+    },
+    {
+      "limitations": [
+        "No current treatment can halt or reverse cartilage damage.",
+        "Risk of GI bleeding and cardiovascular events with long-term oral NSAID use."
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Migraine"
+    },
+    {
+      "summary": [
+        "Triptans are the mainstay for acute moderate-to-severe attacks.",
+        "Prophylactic therapy is indicated for patients with frequent or debilitating attacks.",
+        "CGRP inhibitors represent a newer, targeted class for prevention and acute treatment."
+      ]
+    },
+    {
+      "limitations": [
+        "Overuse of acute medications can lead to medication overuse headache.",
+        "Accurate diagnosis is based solely on clinical history, leading to potential misdiagnosis."
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Gastroesophageal Reflux Disease (GERD)"
+    },
+    {
+      "summary": [
+        "Proton pump inhibitors (PPIs) are the most potent acid-suppressing agents.",
+        "Lifestyle changes include elevating the head of the bed and avoiding late-night meals.",
+        "Endoscopy is required to evaluate for complications like Barrett's esophagus."
+      ]
+    },
+    {
+      "limitations": [
+        "Long-term PPI use is associated with potential risks (e.g., bone fracture, infections).",
+        "A significant portion of patients do not respond fully to acid suppression alone."
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Anemia (Iron Deficiency)"
+    },
+    {
+      "summary": [
+        "The underlying cause (e.g., occult GI bleeding) must be identified and treated.",
+        "Oral ferrous sulfate is the standard treatment for replacement.",
+        "Treatment duration usually requires 3–6 months to replenish iron stores."
+      ]
+    },
+    {
+      "limitations": [
+        "Poor gastrointestinal tolerance is common with oral iron supplements.",
+        "Delay in identifying serious underlying pathology (e.g., cancer) due to focus on iron replacement."
+      ]
+    }
+  ],
+  [
+    {
+      "name": "HIV/AIDS"
+    },
+    {
+      "summary": [
+        "Antiretroviral therapy (ART) is recommended for all infected individuals.",
+        "Treatment goal is to achieve an undetectable viral load to prevent transmission.",
+        "PrEP (Pre-Exposure Prophylaxis) is highly effective for prevention."
+      ]
+    },
+    {
+      "limitations": [
+        "Drug resistance can develop due to poor adherence to ART regimens.",
+        "Lifelong treatment carries a risk of long-term drug toxicities and side effects."
+      ]
+    }
+  ]
+]

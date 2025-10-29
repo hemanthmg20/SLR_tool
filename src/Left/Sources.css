@@ -1,0 +1,92 @@
+.sources-card {
+  --primary-color: #0078d7;
+  --text-color: #334155;
+  --card-bg: linear-gradient(135deg, #f9fcff, #ffffff);
+  --card-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  --card-radius: 16px;
+  --item-hover-bg: rgba(0, 120, 215, 0.05);
+  --item-radius: 8px;
+  --warning-color: #dc2626;
+  --warning-bg: #fff1f2;
+
+  margin: 6px;
+  display: flex;
+  flex-direction: column;
+  background: var(--card-bg);
+  border-radius: var(--card-radius);
+  box-shadow: var(--card-shadow);
+  padding: 10px 20px;
+  max-width: 400px;
+  font-family: "Inter", sans-serif;
+}
+
+.card-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--primary-color);
+  margin-bottom: 8px;
+}
+
+.checkbox-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: var(--text-color);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  border-radius: var(--item-radius);
+  padding: 4px 8px;
+  margin: 0 -8px; /* Offset padding to align text */
+}
+
+.checkbox-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary-color);
+  cursor: pointer;
+}
+
+.checkbox-item:hover {
+  background: var(--item-hover-bg);
+}
+
+.checkbox-item:focus-within {
+  background: var(--item-hover-bg);
+  outline: 2px solid transparent;
+}
+
+.checkbox-label {
+  user-select: none;
+}
+
+.card-warning {
+  color: var(--warning-color);
+  background-color: var(--warning-bg);
+  font-size: 0.9rem;
+  margin-top: 8px;
+  padding: 10px 14px;
+  border-radius: var(--item-radius);
+  text-align: center;
+  font-weight: 500;
+}
+
+@media (max-width: 768px) {
+  .sources-card {
+    padding: 16px 20px;
+  }
+
+  .card-heading {
+    font-size: 1.1rem;
+  }
+
+  .checkbox-item {
+    font-size: 0.9rem;
+  }
+}

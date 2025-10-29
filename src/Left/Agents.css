@@ -1,0 +1,73 @@
+.agents-card {
+  margin: 6px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #f9fcff, #ffffff);
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  padding: 10px 20px;
+  max-width: 400px;
+  font-family: "Inter", sans-serif;
+}
+
+.card-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0078d7;
+  margin-bottom: 12px;
+}
+
+.card-status {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 12px;
+  border-radius: 12px;
+  background: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease;
+}
+
+.card-status:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.status-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #334155;
+}
+
+.status-desc {
+  font-size: 0.9rem;
+  color: #64748b;
+}
+
+.green-dot {
+  width: 10px;
+  height: 10px;
+  background: #22c55e;
+  border-radius: 50%;
+}
+
+@media (max-width: 768px) {
+  .agents-card {
+    padding: 16px 20px;
+  }
+
+  .card-heading {
+    font-size: 1.1rem;
+  }
+
+  .status-title {
+    font-size: 0.9rem;
+  }
+
+  .status-desc {
+    font-size: 0.85rem;
+  }
+}

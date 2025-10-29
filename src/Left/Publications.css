@@ -1,0 +1,65 @@
+.publications-card {
+  margin: 6px;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(135deg, #f9fcff, #ffffff);
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.06);
+  padding: 10px 20px;
+  max-width: 400px;
+  font-family: "Inter", sans-serif;
+}
+
+.card-heading {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #0078d7;
+  margin-bottom: 8px;
+}
+
+.checkbox-list {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.checkbox-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.95rem;
+  color: #334155;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.checkbox-item input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+  accent-color: #0078d7;
+  cursor: pointer;
+}
+
+.checkbox-item:hover {
+  background: rgba(0, 120, 215, 0.05);
+  border-radius: 8px;
+  padding: 4px 8px;
+}
+
+.checkbox-label {
+  user-select: none;
+}
+
+@media (max-width: 768px) {
+  .publications-card {
+    padding: 16px 20px;
+  }
+
+  .card-heading {
+    font-size: 1.1rem;
+  }
+
+  .checkbox-item {
+    font-size: 0.9rem;
+  }
+}
